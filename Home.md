@@ -9,3 +9,4 @@ We have played a few modpacks ourselves but noticed they were too easy. So we de
 We wanted a challenge and a way to have fun playing together ourselves. So yes, this is a modpack designed to be played in co-op; but single player is an enjoyable experience nonetheless, even if more challenging.
 We picked Fabric as it is very lightweight and optimized. It has a more modern approach to modding and some cool mods that we couldn't not include.
 
+# [Getting Started (click me)](https://github.com/elpideus/Singh/wiki/Getting-Started)
